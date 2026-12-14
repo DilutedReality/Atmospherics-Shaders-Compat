@@ -1,0 +1,9 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "gg.atmosshaders.mixin",
+  "plugin": "gg.atmosshaders.MixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["AtmosEventShaderLightMixin", "AtmosEventNormalsMixin", "AtmosPackSafeNormalMixin", "AtmosFunnelTintMixin", "AtmosTornadoShaderMixin", "AtmosSpectacleFxMixin", "AtmosAuroraOnceMixin", "AtmosVoyageSeaMixin", "AtmosSpectacleIrisMixin", "AtmosCometHeadMixin", "AtmosCometHeadSkyMixin", "AtmosAuroraWorldMixin", "AtmosSwashDepthMixin", "AtmosJetCirrusMixin", "AtmosSwashPackWaterMixin", "AtmosFireRainbowMixin", "AtmosPhotonCloudsMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

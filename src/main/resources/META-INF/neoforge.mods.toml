@@ -1,0 +1,55 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/DilutedReality/Atmospherics-Shaders-Compat/issues"
+
+[[mods]]
+modId = "atmospherics_shader_fixes"
+version = "1.1.0"
+displayName = "Atmospherics Shader Fixes"
+authors = "Gears & Grimoires"
+credits = "Create: Atmospherics by Enzonic Studios"
+displayURL = "https://github.com/DilutedReality/Atmospherics-Shaders-Compat"
+displayTest = "IGNORE_ALL_VERSION"
+description = '''
+Makes Create: Atmospherics' weather events look right under Iris shader packs (Complementary, BSL, MakeUp and others), close to how they look without shaders. For Create: Atmospherics 2.0 and 2.1. Client only, not needed on servers.
+- Tornadoes, supercells, maelstroms and the other events no longer turn into flat black shapes at dusk and night.
+- Storm surfaces are lit evenly by the pack's own daylight, dusk or moonlight and keep Atmospherics' own shading instead of turning near-black; the cube tornado is lit face by face.
+- Tornadoes and waterspouts are drawn as the real rotating cube tornado instead of plain white cubes; funnels are storm grey turning dusty near the ground instead of flat lavender.
+- The shaders-off pixel look (world-aligned pixels, dithered see-through, posterised colour) is rebuilt with textures a shader pack can draw.
+- Sky events (Great Comet, meteor showers, rainbows, halos, sprites, noctilucent clouds) also show with packs that draw their own sky, the comet, meteors, rainbows and aurora also show in Photon, the comet keeps its head and hides only behind the clouds you see, and the aurora no longer flickers.
+- Comet tails, light pillars, crepuscular rays, nacreous clouds and the eclipse corona keep their shape instead of coming out empty; jet stream cirrus shows its streaks instead of dark blotches; fire rainbows appear even when the pack tilts the sun.
+- Sea events (maelstrom, painted sea, Sargasso weed, Milky Sea) ride the waves instead of sinking under them; on Atmospherics 2.0, beach surf and tsunami floods use the pack's own water (except in Photon; 2.1 does this itself).
+- Also with and without shaders: a tornado's colour follows its Fujita grade (F1 light grey to F5 dark grey, waterspouts bright spray to heavy blue-grey), supercell rain shafts sit under their cloud, and the maelstrom is drawn without its driftwood boxes.
+'''
+
+[[mixins]]
+config = "atmospherics_shader_fixes.mixins.json"
+
+[[dependencies.atmospherics_shader_fixes]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.atmospherics_shader_fixes]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.atmospherics_shader_fixes]]
+modId = "aeronauticswinds"
+type = "required"
+versionRange = "[2.0.0,2.2)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.atmospherics_shader_fixes]]
+modId = "iris"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "CLIENT"
