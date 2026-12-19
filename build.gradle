@@ -1,0 +1,57 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.150'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    // Output: build/libs/atmospherics_shader_fixes-<version>.jar
+    archivesName = mod_id
+}
+
+// Minecraft 1.21.1 runs on Java 21
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    // Minecraft 1.21.1 with Mojang's names, plus NeoForge and the libraries it ships
+    // (Mixin, ASM, JOML, SLF4J, Maven Artifact)
+    version = project.neo_version
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+dependencies {
+    // Create: Atmospherics (and Create / Sable if the compiler asks for them).
+    // Compile-only: they are NOT packed into your jar.
+    compileOnly fileTree(dir: 'libs', include: ['*.jar'])
+}
+
+// Stop early with a clear message if libs/ has no jar in it
+def libsDir = file('libs')
+tasks.named('compileJava') {
+    doFirst {
+        def jars = libsDir.listFiles()?.findAll { it.name.endsWith('.jar') }
+        if (!jars) {
+            throw new GradleException("No jar in the libs folder. Copy your Create: Atmospherics jar into libs/ and run the build again.")
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+jar {
+    manifest {
+        attributes(
+            'Implementation-Title': mod_id,
+            'Implementation-Version': mod_version
+        )
+    }
+}
