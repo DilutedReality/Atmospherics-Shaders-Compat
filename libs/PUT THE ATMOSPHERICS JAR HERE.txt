@@ -1,0 +1,10 @@
+Copy your Create: Atmospherics jar into this folder before building.
+
+Your README says the mod is compiled against Create: Atmospherics 2.0.0
+(on CurseForge: create_atmospherics-2.0.0-oceans-e638ce3.jar), so use that one.
+
+If the build fails with "cannot find symbol" or "class file for ... not found"
+and the missing class starts with com.simibubi.create or mentions sable or veil,
+copy your Create and Sable jars in here too and run the build again.
+
+Nothing in this folder ends up inside your mod's jar.

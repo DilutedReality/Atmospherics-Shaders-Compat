@@ -1,12 +1,14 @@
 <p align="center"><img src="docs/logo.png" width="160" alt=""></p>
 
-# Atmospherics Shader Fixes
+# Atmospherics Shader Compat
 
 **Create: Atmospherics' weather events, made to look right under Iris shader packs.**
 
 Create: Atmospherics draws its rare weather events (tornadoes, supercells, comets, auroras, sea events and many more) with its own shaders. Shader packs such as Complementary, BSL or MakeUp cannot run those shaders, so with a pack on many events turn into flat black or white shapes, lose their pixel look, or never show at all. This mod rebuilds them so they look close to how they look without shaders.
 
 Works with Create: Atmospherics 2.0 and 2.1.
+
+**Download:** get the jar from the [Releases](https://github.com/DilutedReality/Atmospherics-Shaders-Compat/releases) page.
 
 ## With a shader pack on
 - **No more black shapes at night.** Tornadoes, supercells, maelstroms, walls and rings keep their colour at dusk and night instead of turning into flat black silhouettes.
@@ -62,6 +64,12 @@ Please report problems in the [issues](https://github.com/DilutedReality/Atmosph
 - `tools/test-programs`: the small programs that made `pixel_00.png` to `pixel_31.png` and `jet_cirrus.png` in `src/main/resources/assets/atmospherics_shader_fixes/textures/fx` (`white.png` is a plain white 4x4). They contain code translated from Create: Atmospherics' shaders (MIT, Copyright (c) 2026 enzonic); the notice is at the top of each file.
 
 ## Building
-There is no Gradle build in this repository yet. The jar is compiled with `javac --release 21` against Minecraft 1.21.1 with Mojang's names and NeoForge 21.1 (the classes of a NeoForge development setup), Create: Atmospherics 2.0.0, and the libraries NeoForge ships (Mixin, ASM, JOML, SLF4J, Maven Artifact). The classes and `src/main/resources` are then packed into a jar whose manifest has `Implementation-Title: atmospherics_shader_fixes` and the version from `neoforge.mods.toml`.
+The repository uses NeoForge's ModDevGradle (based on the official 1.21.1 MDK). You need Java 21.
+
+1. Copy the Create: Atmospherics 2.0.0 jar into `libs/` (it is only used to compile against and is not packed into the mod).
+2. Run `gradlew build` (`./gradlew build` on Linux or macOS). The first build downloads Gradle, NeoForge and Minecraft.
+3. The jar is written to `build/libs/atmospherics_shader_fixes-<version>.jar`.
+
+If the compiler asks for Create or Sable classes, copy those jars into `libs/` as well. When you change the version, change it in both `gradle.properties` (`mod_version`) and `neoforge.mods.toml`.
 
 To find which patch causes a problem, start the game with `-Datmospherics_shader_fixes.skip=PatchName1,PatchName2` (the class names in the mixins file); the log then lists the patches left out.
