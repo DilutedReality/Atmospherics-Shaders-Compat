@@ -6,7 +6,7 @@ issueTrackerURL = "https://github.com/DilutedReality/Atmospherics-Shaders-Compat
 [[mods]]
 modId = "atmospherics_shader_fixes"
 version = "1.1.0"
-displayName = "Atmospherics Shader Fixes"
+displayName = "Atmospherics Shader Compat"
 authors = "Gears & Grimoires"
 credits = "Create: Atmospherics by Enzonic Studios"
 displayURL = "https://github.com/DilutedReality/Atmospherics-Shaders-Compat"
