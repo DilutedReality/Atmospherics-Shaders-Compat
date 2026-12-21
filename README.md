@@ -46,6 +46,8 @@ Create: Atmospherics 2.0.0 and 2.1.0, Create 6.0.10, Sable 2.0.6, Iris 1.8.14 Be
 ## Credits
 Create: Atmospherics is made by Enzonic Studios. This is an unofficial add-on and is not affiliated with them. Made for the Gears & Grimoires modpack and shared so everyone can use it. MIT licence.
 
+Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
+
 ## Pictures
 Each row: without this mod on the left, with it on the right (Complementary Unbound, Create: Atmospherics 2.0).
 
