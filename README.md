@@ -18,7 +18,7 @@ Works with Create: Atmospherics 2.0 and 2.1.
 - **Sky events show up.** The Great Comet, meteor showers, rainbows, halos, red sprites and noctilucent clouds also appear with packs that draw their own sky (MakeUp), and the comet, meteors, rainbows and aurora also appear in Photon. The comet keeps its head and tail and hides only behind the clouds you can actually see, and the aurora no longer flickers.
 - **Spectacles keep their shape.** Comet tails, light pillars, crepuscular rays, nacreous clouds and the eclipse corona no longer come out empty; jet stream cirrus shows its streaks instead of dark blotches; fire rainbows appear even when the pack tilts the sun's path.
 - **Sea events ride the waves.** The maelstrom, painted sea, Sargasso weed and Milky Sea no longer sink under the pack's waves.
-- **Beach surf (Atmospherics 2.0).** Surf and tsunami floods use the pack's own water and no longer flicker against the ground. Atmospherics 2.1 does this itself.
+- **Beach surf (Atmospherics 2.0).** Surf and tsunami floods use the pack's own water and no longer flicker against the ground. The thin dark wet-sand and silt strips along the surf are left out, because packs turned them into black patches. Atmospherics 2.1 does this itself.
 
 ## With and without shaders
 - A tornado's colour follows its Fujita grade: F1 light grey to F5 dark grey; waterspouts go from bright spray to heavy blue-grey.
@@ -33,6 +33,7 @@ Everything else only happens while a shader pack is on.
 - **Photon** keeps its own clouds. Atmospherics' clouds come out as black blocks in Photon, so they are left out there: storms show Photon's overcast instead of Atmospherics' storm clouds, and sky events show in front of Photon's clouds instead of behind them. Effects are drawn solid, without see-through edges (the aurora's red glow comes out as orange blocks). Sky events are drawn at 80 % of your render distance, so they can show in front of far hills in the outer part of your view. On Atmospherics 2.0 the beach surf keeps Atmospherics' own water instead of Photon's.
 - **MakeUp** draws self-lit things without their colour, so far glows such as the comet's head stay white there. Under MakeUp the aurora is left to Atmospherics, which keeps its colours in that pack.
 - **Sildur's Vibrant** lights funnels very brightly, and a storm in front of the sun turns orange-brown.
+- **Spray ring:** with a pack on, the spray ring at the foot of tornadoes and waterspouts is left out, because packs drew it as dark lines.
 
 ## Requirements
 - Minecraft 1.21.1 with NeoForge 21.1.228 or newer (Sable needs it)
