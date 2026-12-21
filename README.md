@@ -45,7 +45,7 @@ Everything else only happens while a shader pack is on.
 Create: Atmospherics 2.0.0 and 2.1.0, Create 6.0.10, Sable 2.0.6, Iris 1.8.14 Beta 1 and Sodium 0.8.13 on NeoForge 21.1.265, with the 15 most downloaded shader packs for 1.21.1: Complementary Reimagined and Unbound, BSL, MakeUp Ultra Fast, Bliss, Solas, Photon, Insanity, Sildur's Vibrant, Mellow, Hysteria, Spooklementary, AstraLex, SuperDuperVanilla and Nostalgia. Also with the Create add-ons Colorwheel and Iris & Oculus Flywheel Compat (Atmospherics 2.1, with Complementary Unbound, BSL and MakeUp).
 
 ## Credits
-Create: Atmospherics is made by Enzonic Studios. This is an unofficial add-on and is not affiliated with them. Made for the Gears & Grimoires modpack and shared so everyone can use it. MIT licence.
+Create: Atmospherics is made by Enzonic Studios. This is an unofficial add-on and is not affiliated with them. Made for the Brass & Arcana modpack and shared so everyone can use it. MIT licence.
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
 
