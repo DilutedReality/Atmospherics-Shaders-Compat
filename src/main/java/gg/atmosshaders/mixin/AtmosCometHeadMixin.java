@@ -31,6 +31,16 @@ public abstract class AtmosCometHeadMixin {
     return type.place;
   }
 
+  /**
+   * World-pass events are skipped when they are further away than their size. Sky events show everywhere, as they do
+   * without a shader pack. (Only this distance check asks for the radius there, and without a pack they never reach it.)
+   */
+  @Redirect(method = "onRenderStage", remap = false, at = @At(value = "INVOKE", remap = false,
+      target = "Lcom/enzonic/aeronauticswinds/weather/event/RareEvent;radius()F"))
+  private static float gg$skyAtAnyDistance(RareEvent event) {
+    return event.type().place == RareEventType.Place.SKY ? 1.0E9F : event.radius();
+  }
+
   @Inject(method = "drawOne", at = @At("HEAD"), cancellable = true, remap = false)
   private static void gg$skyEventStart(@Coerce Object draw, ClientLevel level, Camera camera, RareEvent rare, double time, float partial,
                                        double s, float daylight, CallbackInfo ci) {
